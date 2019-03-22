@@ -16,17 +16,13 @@
 
          1. The system shall allow user to reset their password through email confirmation token.
 
-   1. Members: A member of the site is a registerated user of the system. The system shall allow members to individually post updates, form groups and post group updates, comment, complaint, like and dislike other members' updates and join already formed groups.
+   1. Members: A member of the site is a registered user of the system. The system shall allow members to individually post sticks, form groups and post group sticks, comment, complaint, like other members' updates and join already formed groups.
 
-      1. The system shall allow users to post simple updates consisting an image and short text of 240 characters.
+      1. The system shall allow users to post simple updates consisting categories, location information(text), images and text.
 
-         1. The system shall allow user to post multiple updates as a bargain story thread.
+         1. The system shall allow users to tag the updates.
 
-         1. The system shall allow users to tag the updates and threads.
-
-         1. The system shall allow users to like, dislike, comment and complaint about other members updates and threads.
-
-         1. The system shall allow users to repost another members update.
+         1. The system shall allow users to save, comment and complaint about other members sticks.
 
    1. The  system shall allow users to create groups.
 
@@ -34,26 +30,22 @@
 
       1. The system shall allow group admins to assign other group members as admins.
 
-      1. The system shall allow group admins to invite other members to their group.
-
-      1. The system shall allow members to join a group with or without invitation.
+      1. The system shall allow members to join a group.
 
       1. The system shall allow initial group admin to ban other group admins.
 
       1. The system shall allow the group admins to ban group members.
 
-      1. The system only allow group admins to post a group update.
+      1. The system only allow group admins to post a group sticks.
 
    1. The system shall allow users to follow other users. 
 
-      1. The system shall show the members updates in their followers timeline.
+      1. The system shall show the members sticks in their followers timeline.
 
-      1. The system shall recommend members to follow according to active members follow list.
+      1. The system shall recommend members to follow according to active members interests and location.
 
-         1. The system shall order all members of the members follow list members' follow list according to number of followers they have from the active members follow list and recommend top 10.
-
-         1. The system shall allow user to delete a recommendation and update the recommendation list by recommending the next member in the list from previous article.
-
-      1. The system shall show likes of the members who are in the active members follow list.
+   1. The members shall be able to create boards to save the sticks of other members'.
+   1. The system shall rank members according to number of saves of their sticks.
+   
 
 
