@@ -1,4 +1,4 @@
-1. Firsatyeri.com is a membership based bargain sharing platform that shall allow users to create accounts as members, form groups and post updates about bargains and sales.
+1. Firsatyeri.com is a membership based bargain sharing platform that shall allow users to create accounts as members, form groups and post updates(called sticks) about bargains and sales.
 
    1. Account: The users shall register and create account with their email, username and password and can further login to system with the same credentials.
 
@@ -16,13 +16,14 @@
 
          1. The system shall allow user to reset their password through email confirmation token.
 
-   1. Members: A member of the site is a registered user of the system. The system shall allow members to individually post sticks, form groups and post group sticks, comment, complaint, like other members' updates and join already formed groups.
+   1. Members: A member of the site is a registered user of the system. The system shall allow members to individually post sticks, form groups and post group sticks, comment, complaint, like other members' sticks and join already formed groups.
 
-      1. The system shall allow users to post simple updates consisting categories, location information(text), images and text.
+      1. The system shall allow users to post simple sticks consisting categories, location information(text), images and text.
 
-         1. The system shall allow users to tag the updates.
+         1. The system shall allow users to tag the sticks.
 
          1. The system shall allow users to save, comment and complaint about other members sticks.
+         1. The system shall allow users to update and delete their own sticks.
 
    1. The  system shall allow users to create groups.
 
@@ -38,6 +39,8 @@
 
       1. The system only allow group admins to post a group sticks.
 
+      1. The system only allow any member to complain about a group.
+
    1. The system shall allow users to follow other users. 
 
       1. The system shall show the members sticks in their followers timeline.
@@ -46,6 +49,6 @@
 
    1. The members shall be able to create boards to save the sticks of other members'.
    1. The system shall rank members according to number of saves of their sticks.
-   
+   1. The system admins shall be able to ban members and destroy groups.
 
 
